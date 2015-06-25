@@ -53,6 +53,8 @@ In a new tab, `cd Servers/Chats`
 2. `npm install`
 3. `foreman start`
 
+*Note: To configure the clients to talk to your local servers, uncomment any lines containing `localhost`.*
+
 
   [1]: http://brew.sh
   [2]: https://github.com/ddollar/foreman
