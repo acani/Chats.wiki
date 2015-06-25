@@ -1,14 +1,14 @@
 ## Components
 
 * Servers
-    * [Database Server][1]
-    * [REST Server][2]
-    * [Chat Server][3]
+    * [Database][1]
+    * [REST][2]
+    * [Chat][3]
 
 * Clients
-    * [iPhone Client][4]
-    * [Android Client][5]
-    * [Web Client][6]
+    * [iPhone][4]
+    * [Android][5]
+    * [Web][6]
 
 
   [1]: https://github.com/acani/Chats/tree/master/Servers/Database
