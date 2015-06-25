@@ -5,7 +5,7 @@
 
     * [REST][4]
         * [Rack][5]: a [Ruby][6] web server
-        * [Passwordless Authentication][7] for the [signup & login flow][8]
+        * [Passwordless authentication][7] for the [signup & login flow][8]
         * [TextBelt][9] sends SMS texts
         * [Amazon S3][10] stores user pictures
 
