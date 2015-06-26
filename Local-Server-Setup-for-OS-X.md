@@ -28,7 +28,9 @@ In a new tab, `cd Servers/Database`
 
     Press Command-. to stop.
 
-3. Initialize the `chats` Database
+3. (Re)initialize the `chats` Database
+
+    *Warning: this will delete all data stored in the `chats` database.
 
     1. Start PostgreSQL.
 
