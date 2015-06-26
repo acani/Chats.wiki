@@ -30,9 +30,9 @@ In a new tab, `cd Servers/Database`
 
 3. (Re)initialize the `chats` Database
 
-    *Note: Do this for your changes to any of the `.sql` files to take effect.*
+    *Note: This causes changes made to any of the `.sql` files to take effect.*
 
-    *Warning: this will delete all data stored in the `chats` database.*
+    *Warning: This deletes all data stored in the `chats` database.*
 
     1. Start PostgreSQL.
 
