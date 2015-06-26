@@ -1,6 +1,8 @@
-### iPhone Client
+### Clients
 
-#### Art & Design
+#### iPhone Client
+
+##### Art & Design
 
 Compliments of Apple
 
@@ -10,7 +12,7 @@ Compliments of Apple
 
 Command to find files: `find /Applications/Xcode.app/ -name *.png`
 
-#### Avatars
+##### Avatars
 
 1. http://uifaces.com/mattdipasquale
 2. http://uifaces.com/samihah
@@ -36,7 +38,7 @@ Command to find files: `find /Applications/Xcode.app/ -name *.png`
 
 Blank Avatar. [User][4] designed by [Lynn Christensen][5] from the [Noun Project][6]
 
-#### Tab Bar Icons
+##### Tab Bar Icons
 
 1. [Users][7]
 2. [Chats][8]
