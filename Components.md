@@ -11,9 +11,10 @@
     * [Web Client][6]
 
 
-  [1]: https://github.com/acani/Chats/tree/master/Servers/Database
-  [2]: https://github.com/acani/Chats/tree/master/Servers/REST
-  [3]: https://github.com/acani/Chats/tree/master/Servers/Chat
-  [4]: https://github.com/acani/Chats/tree/master/Clients/iPhone
+  [1]: https://github.com/acani/Chats-Database-Server
+  [2]: https://github.com/acani/Chats-REST-Server
+  [3]: https://github.com/acani/Chats-Chat-Server
+
+  [4]: https://github.com/acani/Chats-iPhone-Client
   [5]: https://github.com/acani/Chats/issues/49
   [6]: https://github.com/acani/Chats/issues/50
