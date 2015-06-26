@@ -24,6 +24,12 @@ Or, if you already have one, just add it as a remote
 
     heroku git:remote -a your-app-name
 
+Set config vars for AWS
+
+    heroku config:set AWS_REGION=your_aws_region \
+                      AWS_ACCESS_KEY_ID=your_aws_access_key_id \
+                      AWS_SECRET_ACCESS_KEY=your_aws_secret_access_key
+
 #### Deployment
 
     git push heroku master
