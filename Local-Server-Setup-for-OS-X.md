@@ -8,12 +8,11 @@
         gem update
         gem clean
 
-*Note: Start the servers in the order listed below so that the port numbers they're assigned match up with those hardcoded in the clients.*
-
 3. Install [Foreman][2]
 
         gem install foreman
 
+*Note: Start the servers in the order listed below so that the port numbers they're assigned match up with those hardcoded in the clients.*
 
 ### Database Server
 
