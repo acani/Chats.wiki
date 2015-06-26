@@ -6,7 +6,7 @@ First, deploy the REST server (below). During the first deployment of the REST s
 
 #### Deployment
 
-To upload your `chats` database to Heroku, make sure its initialized and running locally, then run
+Initialize and run the `chats` database locally, then push it to Heroku.
 
     heroku pg:push chats DATABASE_URL
 
