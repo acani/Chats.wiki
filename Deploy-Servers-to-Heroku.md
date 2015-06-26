@@ -37,4 +37,9 @@ Set config vars for AWS
 #### See Also
 
 * https://devcenter.heroku.com/articles/git#creating-a-heroku-remote
+* https://devcenter.heroku.com/articles/config-vars
 * https://devcenter.heroku.com/articles/heroku-postgresql
+* `heroku help`
+* `heroku help apps`
+* `heroku help config`
+* `heroku help pg`
