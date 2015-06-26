@@ -1,4 +1,4 @@
-*Note: Start the servers in the order listed below so that the port numbers they're assigned match up with those hardcoded in the clients.*
+### Basic Tools
 
 1. Install [Homebrew][1]
 2. Install Ruby
@@ -8,12 +8,14 @@
         gem update
         gem clean
 
+*Note: Start the servers in the order listed below so that the port numbers they're assigned match up with those hardcoded in the clients.*
+
 3. Install [Foreman][2]
 
         gem install foreman
 
 
-### Database
+### Database Server
 
 In a new tab, `cd Servers/Database`
 
@@ -35,7 +37,7 @@ In a new tab, `cd Servers/Database`
 
     3. In a new tab, run `rake psql` to (re)create the `chats` database and its extensions, tables, and functions. Then, you can connect by running `psql chats`.
 
-### REST
+### REST Server
 
 In a new tab, `cd Servers/REST`
 
@@ -45,7 +47,7 @@ In a new tab, `cd Servers/REST`
 
 To test it, run `rake test` in a separate Terminal tab.
 
-### Chat
+### Chat Server
 
 In a new tab, `cd Servers/Chats`
 
