@@ -56,6 +56,5 @@ Blank Avatar. [User][4] designed by [Lynn Christensen][5] from the [Noun Project
 [8]: https://thenounproject.com/term/message/1332/
 [9]: https://thenounproject.com/term/profile/12930/
 [10]: https://thenounproject.com/term/settings/89645/
-[11]: file:///Applications/Messages.app/Contents/Resources/Received Message.aiff
-
+[11]: file:///Applications/Messages.app/Contents/Resources/Received Message.aiff  
 [12]: file:///Applications/Messages.app/Contents/Resources/Sent Message.aiff
