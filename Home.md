@@ -1,6 +1,6 @@
 * [[Testing]]
 * [[Components]]
 * [[Technology]]
-* [[Local Development on OS X]]
+* [[Run Servers Locally on OS X]]
 * [[Credits]]
 * [[Related]]
