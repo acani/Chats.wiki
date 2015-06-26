@@ -2,11 +2,11 @@
 
 #### Setup
 
-During the REST server's first deployment, Heroku automatically creates a PostgreSQL database.
+First, deploy the REST server (below). During the first deployment of the REST server, Heroku automatically will add on an accompanying PostgreSQL database.
 
 #### Deployment
 
-To upload your `chats` database to Heroku, make sure its running locally, then run
+To upload your `chats` database to Heroku, make sure its initialized and running locally, then run
 
     heroku pg:push chats DATABASE_URL
 
