@@ -2,5 +2,6 @@
 * [[Components]]
 * [[Technology]]
 * [[Run Servers Locally on OS X]]
+* [[Deploy Servers to Heroku]]
 * [[Credits]]
 * [[Related]]
