@@ -2,7 +2,7 @@
 
 #### Setup
 
-First, deploy the REST server (below). During the first deployment of the REST server, Heroku automatically will add on an accompanying PostgreSQL database.
+First, deploy the REST server (below). During the first deployment of the REST server, Heroku will automatically add on an accompanying PostgreSQL database.
 
 #### Deployment
 
