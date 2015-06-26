@@ -1,29 +1,29 @@
 * [Servers][1]
 
-    * [Database][2]
+    * [Database Server][2]
         * [PostgreSQL][3] stores user data & sessions
 
-    * [REST][4]
+    * [REST Server][4]
         * [Rack][5]: a [Ruby][6] web server
         * [Passwordless authentication][7] for the [signup & login flow][8]
         * [TextBelt][9] sends SMS texts
         * [Amazon S3][10] stores user pictures
 
-    * Chat
+    * Chat Server
         * [Node.js][11]: [JavaScript][12] server
         * [WebSockets][13] for two-way communication between client & server
 
 * [Clients][14]
 
-    * [iPhone][15]
+    * [iPhone Client][15]
         * [Xcode][16] for development
         * [iOS][17] SDK: Foundation, UIKit, etc.
         * [Swift Programming Language][18]
 
-    * [Android][19]
+    * [Android Client][19]
         * [Android SDK][20] & [Java][21]
 
-    * [Web][22]
+    * [Web Client][22]
         * [HTML][23], [CSS][24], and [JavaScript][25]
 
 
