@@ -34,11 +34,16 @@ Set config vars for AWS
 
     git push heroku master
 
-#### See Also
+### See Also
+
+#### Heroku Dev Center
 
 * https://devcenter.heroku.com/articles/git#creating-a-heroku-remote
 * https://devcenter.heroku.com/articles/config-vars
 * https://devcenter.heroku.com/articles/heroku-postgresql
+
+### Heroku Help Commands
+
 * `heroku help`
 * `heroku help apps`
 * `heroku help config`
