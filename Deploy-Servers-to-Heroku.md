@@ -24,7 +24,7 @@ Or, if you already have one, just add it as a remote
 
         git push heroku master
 
-### See Also
+#### See Also
 
 * https://devcenter.heroku.com/articles/git#creating-a-heroku-remote
 * https://devcenter.heroku.com/articles/heroku-postgresql
