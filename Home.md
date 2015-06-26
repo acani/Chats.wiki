@@ -2,4 +2,5 @@
 * [[Components]]
 * [[Technology]]
 * [[Local Server Setup for OS X]]
+* [[Credits]]
 * [[Related]]
