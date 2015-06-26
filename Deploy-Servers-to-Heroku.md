@@ -1,7 +1,5 @@
 ### Database & REST Servers
 
-See also: https://devcenter.heroku.com/articles/git#creating-a-heroku-remote
-
     cd Servers/REST
 
 #### Setup
@@ -26,3 +24,7 @@ Or, if you already have one, just add it as a remote
 
         git push heroku master
 
+### See Also
+
+* https://devcenter.heroku.com/articles/git#creating-a-heroku-remote
+* https://devcenter.heroku.com/articles/heroku-postgresql
