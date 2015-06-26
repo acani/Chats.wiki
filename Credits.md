@@ -1,5 +1,3 @@
-### Clients
-
 #### iPhone Client
 
 ##### Art & Design
