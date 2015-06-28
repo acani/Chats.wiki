@@ -1,6 +1,6 @@
 ### Servers
 
-*Note: Start the servers in the order listed below so that the port numbers they're assigned match up with those hardcoded in the clients.*
+*Note: After setting up all three servers, you can start them by running `foreman start` from the `Servers` directory.*
 
 1. Install [Homebrew][1]
 2. Install Ruby
@@ -16,37 +16,36 @@
 
 #### Database Server
 
-In a new tab, `cd Servers/Database`
-
 1. Install [PostgreSQL][3]
 
         brew install postgresql
 
 2. Start PostgreSQL
 
-        foreman start
+        cd Servers
+        foreman start database
 
     Press Command-. to stop.
 
-3. (Re)initialize the `chats` Database
+3. (Re)initialize the local `chats` Database
 
     *Note: This causes changes made to any of the `.sql` files to take effect.*
 
-    *Warning: This deletes all data stored in the `chats` database.*
+    *Warning: This deletes all data stored in the local `chats` database.*
 
     1. Start PostgreSQL.
 
     2. If PostgreSQL is already running, ensure all client connections to the `chats` database are closed. You can force this by stopping and then starting PostgreSQL.
 
-    3. In a new tab, run `rake psql` to (re)create the `chats` database and its extensions, tables, and functions. Then, you can connect by running `psql chats`.
+    3. In a new tab, `cd` to `Servers/Database` and run `rake psql` to (re)create the local `chats` database and its extensions, tables, and functions. Then, you can connect to it by running `psql chats`.
 
 #### REST Server
 
-In a new tab, `cd Servers/REST`
+* In `Servers`, run `cp .env.example .env`
+* In `Servers/REST`, run:
 
-1. `bundle install`
-2. `cp .env.example .env`
-3. `foreman start`
+        bundle install
+        foreman start rest
 
 To test it, run `rake test` in a separate Terminal tab.
 
@@ -54,9 +53,9 @@ To test it, run `rake test` in a separate Terminal tab.
 
 In a new tab, `cd Servers/Chats`
 
-1. `brew install node`
-2. `npm install`
-3. `foreman start`
+* `brew install node`
+* In `Servers/Chat`, run `npm install`
+* In `Servers`, run `foreman start chat`
 
 *Note: To configure the clients to talk to your local servers, uncomment any lines containing the word `localhost` and restart.*
 
