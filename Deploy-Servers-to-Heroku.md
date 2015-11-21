@@ -26,9 +26,8 @@ Or, if you already have one, just add it as a remote
 
 Set config vars for AWS
 
-    heroku config:set AWS_REGION=your_aws_region \
-                      AWS_ACCESS_KEY_ID=your_aws_access_key_id \
-                      AWS_SECRET_ACCESS_KEY=your_aws_secret_access_key
+    heroku config:set MAILGUN_DOMAIN_NAME=samples.mailgun.org \
+                      MAILGUN_API_KEY=key-3ax6xnjp29jd6fds4gc373sgvjxteol0
 
 #### Deployment
 
