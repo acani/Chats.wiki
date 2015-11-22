@@ -6,9 +6,7 @@ First, set up and deploy the REST server (below). During the first deployment of
 
 #### Deployment
 
-[Start and (re)initialize the `acanichats` database locally](https://github.com/acani/Chats/wiki/Run-Servers-Locally-on-OS-X#database-server).
-
-Push it to Heroku
+[Start and (re)initialize the `acanichats` database locally](https://github.com/acani/Chats/wiki/Run-Servers-Locally-on-OS-X#database-server). Then, push it to Heroku.
 
     heroku pg:reset DATABASE_URL
     heroku pg:push acanichats DATABASE_URL
