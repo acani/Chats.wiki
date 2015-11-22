@@ -2,6 +2,7 @@
 
 * [[Components]]
 * [[Technology]]
+* [[Architecture]]
 
 #### Development & Testing
 
