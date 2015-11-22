@@ -12,4 +12,4 @@
 #### Other
 
 * [[Credits]]
-* [[Related]]
+* [[Related Projects]]
