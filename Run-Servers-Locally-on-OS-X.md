@@ -27,17 +27,17 @@
 
     Press Command-. to stop.
 
-3. (Re)initialize the local `chats` Database
+3. (Re)initialize the local `acanichats` Database
 
     *Note: This causes changes made to any of the `.sql` files to take effect.*
 
-    *Warning: This deletes all data stored in the local `chats` database.*
+    *Warning: This deletes all data stored in the local `acanichats` database.*
 
     1. Start PostgreSQL.
 
-    2. If PostgreSQL is already running, ensure all client connections to the `chats` database are closed. You can force this by stopping and then starting PostgreSQL.
+    2. If PostgreSQL is already running, ensure all client connections to the `acanichats` database are closed. You can force this by stopping and then starting PostgreSQL.
 
-    3. In a new tab, `cd` to `Servers/Database` and run `rake psql` to (re)create the local `chats` database and its extensions, tables, and functions. Then, you can connect to it by running `psql chats`.
+    3. In a new tab, `cd` to `Servers/Database` and run `rake psql` to (re)create the local `acanichats` database and its extensions, tables, and functions. Then, you can connect to it by running `psql acanichats`.
 
 #### REST Server
 
