@@ -6,8 +6,7 @@
     * [REST Server][4]
         * [Rack][5]: a [Ruby][6] web server
         * [Passwordless authentication][7] for the [signup & login flow][8]
-        * [TextBelt][9] sends SMS texts
-        * [Amazon S3][10] stores user pictures
+        * [Mailgun][9] sends emails
 
     * Chat Server
         * [Node.js][11]: [JavaScript][12] server
@@ -35,8 +34,7 @@
   [6]: https://www.ruby-lang.org
   [7]: http://passwordless.org/
   [8]: https://github.com/acani/Chats/blob/master/Documents/Signup-Login-Flow.jpg
-  [9]: http://textbelt.com
-  [10]: http://aws.amazon.com/s3/
+  [9]: https://www.mailgun.com
   [11]: https://nodejs.org
   [12]: https://www.javascript.com
   [13]: https://tools.ietf.org/html/rfc6455
