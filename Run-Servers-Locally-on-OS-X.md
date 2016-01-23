@@ -37,7 +37,7 @@
 
     2. If PostgreSQL is already running, ensure all client connections to the `acanichats` database are closed. You can force this by stopping and then starting PostgreSQL.
 
-    3. In a new tab, `cd` to `Servers/Database` and run `rake psql` to (re)create the local `acanichats` database and its extensions, tables, and functions. Then, you can connect to it by running `psql acanichats`.
+    3. In a new tab, `cd` to `Servers/Database` and run `make reset` to (re)create the local `acanichats` database and its extensions, tables, and functions. Then, you can connect to it by running `psql acanichats`.
 
 #### REST Server
 
@@ -47,7 +47,7 @@
         bundle install
         foreman start rest
 
-To test it, run `rake test` in a separate Terminal tab.
+To test it, run `make test` in a separate Terminal tab.
 
 #### Chat Server
 
