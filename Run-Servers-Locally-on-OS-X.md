@@ -57,6 +57,8 @@ In a new tab, `cd Servers/Chats`
 * In `Servers/Chat`, run `npm install`
 * In `Servers`, run `foreman start chat`
 
+- - -
+
 ### Clients
 
 To configure clients to talk to the local REST server, uncomment any lines containing the word `localhost` and restart.
