@@ -57,7 +57,13 @@ In a new tab, `cd Servers/Chats`
 * In `Servers/Chat`, run `npm install`
 * In `Servers`, run `foreman start chat`
 
-*Note: To configure the clients to talk to your local servers, uncomment any lines containing the word `localhost` and restart.*
+### Clients
+
+To configure clients to talk to the local REST server, uncomment any lines containing the word `localhost` and restart.
+
+#### iPhone
+
+Drag & drop the self-signed SSL certificate file located at `Servers/REST/config/ssl/server.crt` onto the running iPhone Simulator window.
 
 
   [1]: http://brew.sh
