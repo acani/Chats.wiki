@@ -1,9 +1,8 @@
 ### Servers
 
-*Note: After setting up all three servers, you can start them by running `foreman start` from the `Servers` directory.*
-
 1. Install [Homebrew][1]
-2. Install Ruby
+
+2. Install [Ruby][5]
 
         brew install ruby
         gem update --system
@@ -22,46 +21,67 @@
 
 2. Start PostgreSQL
 
-        cd Servers
-        foreman start database
+    In a separate Terminal window, run:
 
-    Press Command-. to stop.
+        postgres -D /usr/local/var/postgres
 
-3. (Re)initialize the local `acanichats` Database
+    *Note: Pressing Command-. stops PostgreSQL.*
+
+    Minimize the window.
+
+3. (Re)initialize the local `acani_chats_development` & `acani_chats_test` databases
 
     *Note: This causes changes made to any of the `.sql` files to take effect.*
 
-    *Warning: This deletes all data stored in the local `acanichats` database.*
+    *Warning: This deletes all data stored in both local databases.*
 
-    1. Start PostgreSQL.
+    Start PostgreSQL. Or, if PostgreSQL is already running, close all client connections to both databases, or just stop and restart PostgreSQL.
 
-    2. If PostgreSQL is already running, ensure all client connections to the `acanichats` database are closed. You can force this by stopping and then starting PostgreSQL.
+    To (re)creates the local databases and their extensions, tables, and functions, run:
 
-    3. In a new tab, `cd` to `Servers/Database` and run `make reset` to (re)create the local `acanichats` database and its extensions, tables, and functions. Then, you can connect to it by running `psql acanichats`.
+        cd Servers/Database
+        make                 # resets both databases
+        make development     # resets just the development database
+        make test            # resets just the test database
+
+    *Note: running `psql acani_chats_development` connects you to the local development database.*
 
 #### REST Server
 
-* In `Servers`, run `cp .env.example .env`
-* In `Servers/REST`, run:
+1. Set up the server
 
+        cd Servers/REST
+        cp .env.example .env
         bundle install
-        foreman start rest
 
-To test it, run `make test` in a separate Terminal tab.
+2. Run the tests
+
+        make test
+
+3. Start the server
+
+        foreman start
 
 #### Chat Server
 
-In a new tab, `cd Servers/Chats`
+1. Install [Node.js][4]
 
-* `brew install node`
-* In `Servers/Chat`, run `npm install`
-* In `Servers`, run `foreman start chat`
+        brew install node
+
+2. Set up the chat server
+
+        cd Servers/Chats
+        npm install
+
+3. Run the chat server
+
+        foreman start
 
 - - -
 
 ### Clients
 
-To configure clients to talk to the local REST server, uncomment any lines containing the word `localhost` and restart.
+To configure clients to talk to the local REST server, uncomment any lines in the client code containing the word `localhost` and restart.
 
 #### iPhone
 
@@ -71,3 +91,5 @@ Drag & drop the self-signed SSL certificate file located at `Servers/REST/config
   [1]: http://brew.sh
   [2]: https://github.com/ddollar/foreman
   [3]: http://www.postgresql.org
+  [4]: https://nodejs.org/en/
+  [5]: https://www.ruby-lang.org/en/
